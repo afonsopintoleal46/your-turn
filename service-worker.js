@@ -1,4 +1,4 @@
-const CACHE = "your-turn-279e011a";
+const CACHE = "your-turn-9429aca2";
 const FILES = ["./", "manifest.json", "yourturn-icon-192.png", "yourturn-icon-512.png", "yourturn-icon-maskable.png", "yourturn-icon-apple.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(async c => {
